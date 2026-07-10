@@ -1,0 +1,12 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+}
+
+h1, h2 {
+    color: darkblue;
+}
+
+table {
+    width: 100%;
+}
